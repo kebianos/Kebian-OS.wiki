@@ -8,10 +8,10 @@ Al crear sus propios .md tendra que escojer una app para hacerlo la cual le qued
 </p> 
 
 ## Indice
-- [Sintaxis de MarkDown](./sintaxis-markdown.md)
-- [Uso de HTML en MarkDown](./html-markdown.md)
-- [Imagenes en MarkDown](./img-markdown.md)
+- [Sintaxis de MarkDown](https://github.com/kebianos/Kebian-OS/wiki/sintaxis-markdown)
+- [Uso de HTML en MarkDown](https://github.com/kebianos/Kebian-OS/wiki/html-markdown)
+- [Imagenes en MarkDown](https://github.com/kebianos/Kebian-OS/wiki/img-markdown)
 
 ## Tutorial didactico
-Si desea seguir un tutorial didactico en su PC puede descargar [Obsidian]() y este  [MarkDown]() preparado para que siga el tutorial de forma didactica y eficiente.
+Si desea seguir un tutorial didactico en su PC puede descargar [Obsidian](https://obsidian.md/) y este  [MarkDown]() preparado para que siga el tutorial de forma didactica y eficiente.
     

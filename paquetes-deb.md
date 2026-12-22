@@ -1,12 +1,12 @@
 # Paquetes encontrados en el repositorio de KebianOS
 En este [repositorio](url) encontramos varios paquetes debs echos con el proposito de agregar meta paquetes, apps propias o apps empaquetadas para la distribucion y configuraciones predeterminadas para KebianOS, en el cual encontraremos paquetes como:
 
-- [kebianos-meta-codecs](./packages/kebianos-meta-codecs.md) 
-- [kebianos-desktop-common](./packages/kebianos-desktop-common.md)
-- [calamares-settings-kebianos](./packages/calamares-settings-kebianos.md)
-- [kebianos-apt-repo](./packages/kebianos-apt-repo.md)
-- [godot-engine](./packages/godot-engine.md)
-- [blender](./packages/blender.md)
+- [kebianos-meta-codecs](https://github.com/kebianos/Kebian-OS/wiki/kebianos-meta-codecs) 
+- [kebianos-desktop-common](https://github.com/kebianos/Kebian-OS/wiki/kebianos-desktop-common)
+- [calamares-settings-kebianos](https://github.com/kebianos/Kebian-OS/wiki/calamares-settings-kebianos)
+- [kebianos-apt-repo](https://github.com/kebianos/Kebian-OS/wiki/kebianos-apt-repo)
+- [godot-engine](https://github.com/kebianos/Kebian-OS/wiki/godot-engine)
+- [blender](https://github.com/kebianos/Kebian-OS/wiki/blender)
 
 
 Los paquetes se podrian clasificar de esta manera:
