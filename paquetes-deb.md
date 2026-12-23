@@ -11,7 +11,7 @@ En este [repositorio](url) encontramos varios paquetes debs hechos con el propó
 
 Los paquetes se podrían clasificar de esta manera:
 
-| Paquete | Tipo | Origen | Proposito |
+| Paquete | Tipo | Origen | Propósito |
 | --- | --- | --- | --- |
 | kebianos-meta-codecs | metapaquete | Empaquetado propio, solo contiene dependencias | Proporcionar códecs extras para la visualización de archivos multimedia y web |
 | kebianos-desktop-common                     | metapaquete             | Empaquetado propio, solo contiene dependencias y archivos de configuración                                               | Dar una selección de aplicaciones y paquetes seleccionados para su uso diario |
