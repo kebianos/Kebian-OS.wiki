@@ -1,1 +1,1 @@
-# Aqui va a ver todo lo que aprendi construllendo la distribucion y como hacerlo usted mismo tambien
+# Aquí va a ver todo lo que aprendí construyendo la distribución y cómo hacerlo usted mismo también
