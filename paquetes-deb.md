@@ -3,7 +3,7 @@ En este [repositorio](url) encontramos varios paquetes debs hechos con el propó
 
 - [kebianos-meta-codecs](https://github.com/kebianos/Kebian-OS/wiki/kebianos-meta-codecs) 
 - [kebianos-desktop-common](https://github.com/kebianos/Kebian-OS/wiki/kebianos-desktop-common)
-- [calamares-settings-kebianos](https://github.com/kebianos/Kebian-OS/wiki/calamares-settings-kebianos)
+- [calamares-settings-kebianos](https://github.com/kebianos/Kebian-OS/wiki/calamares-setting-kebianos)
 - [kebianos-apt-repo](https://github.com/kebianos/Kebian-OS/wiki/kebianos-apt-repo)
 - [godot-engine](https://github.com/kebianos/Kebian-OS/wiki/godot-engine)
 - [blender](https://github.com/kebianos/Kebian-OS/wiki/blender)
