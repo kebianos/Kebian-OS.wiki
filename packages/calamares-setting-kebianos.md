@@ -91,17 +91,17 @@ calamares-settings-kebianos
 32 directories, 52 files
 ```
 
-podras ver que algunos archivos dicen `debian`, es porque use la misma configuracion de este y modifique y añadi modulos nuevos, esta configuracion aun esta en desarrollo constante y la vercion mas actual es la `calamares-settings-kebianos_2026.12.21+kebianos1.0.2-7_all`. 
+podrás ver que algunos archivos dicen `debian`, es porque usé la misma configuración de este y modifiqué y añadí módulos nuevos, esta configuración aún está en desarrollo constante y la versión más actual es la `calamares-settings-kebianos_2026.12.21+kebianos1.0.2-7_all`.
 ## Logos
-Los logos de Kebian OS fueron echos a mucha priza y aun es suseptible a cambios, esta en su vercion mas temprana y practicamente podria decirse que el estado actual es su vercion 1.0 de el logo (si se declarara por verciones claro) el siguiente logo es el mas actual:
+Los logos de Kebian OS fueron hechos a mucha prisa y aún es susceptible a cambios, está en su versión más temprana y prácticamente podría decirse que el estado actual es su versión 1.0 de el logo (si se declarara por versiones claro) el siguiente logo es el más actual:
 <p align="center">
     <img src="./img/logo.png" alt="logokebianos-1.0" width="150px">
 </p>
 
 ese es el logo que contiene el branding de el instalador y el que va a ver tanto en el boot de la USB como en todo el instalador de calamares
 
-## Contenido y scritps
-El contenido de los archivos no es un misterio, usted mismo puede ir al [repositorio de alojamiento](https://github.com/kebianos/calamares-settings-kebianos) de el paquete para ver todo su contenido, pero aqui nos centraremos en las modificaciones que se le hicieron a el paquete original de `Debian` 
+## Contenido y scripts
+El contenido de los archivos no es un misterio, usted mismo puede ir al [repositorio de alojamiento](https://github.com/kebianos/calamares-settings-kebianos) de el paquete para ver todo su contenido, pero aquí nos centraremos en las modificaciones que se le hicieron a el paquete original de `Debian`
 
 `/etc/calamares/branding/kebian/branding.desc`
 
@@ -146,4 +146,4 @@ style:
 
 slideshowAPI: 2
 ```
-este es un archivo declarativo de configuracion para aplicar el tema de el instalador de Kebian OS asi como de cualquier otra distribucion, al revisar este archivo vamos a ir de arriba hacia abajo empezando por `componentName:   kebian` este es el identificacodor que se pone en el archivo `/etc/calamares/settings.conf` el cual le dice a calamares cual branding usar
+este es un archivo declarativo de configuración para aplicar el tema de el instalador de Kebian OS así como de cualquier otra distribución, al revisar este archivo vamos a ir de arriba hacia abajo empezando por `componentName:   kebian` este es el identificador que se pone en el archivo `/etc/calamares/settings.conf` el cual le dice a calamares cuál branding usar
