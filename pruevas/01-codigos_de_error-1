@@ -1,0 +1,36 @@
+#!/bin/bash
+#Ejemplo de como se reconoce un error en terminal para futuros scrips
+
+#Entrega de flags. va antes que el resto porque si no da error y se usa un bloque solamente para estas
+
+if [ "$1" = "--help-err" ]; then #Se usa "$1" = "--flag/-f" para resivir la flag
+    cat << 'ERR'
+Codigos de error:
+WiFi:
+<-->:1              La computadora no esta conectada a el internet.
+
+Root:
+<--->:1             El scritp no se ejecuto como root
+ERR
+#Por tradicion se usa EOF pero no es obligatorio. El que cierra todo el bloque se pone en la columna 0 sin espacios ni nada, o tambien poniendole <<- para cosmetico.
+    exit 0
+fi
+
+echo "Probando WiFi" #Se imprime en pantalla. se usan comillas para evitar errores con bash
+
+salida=$(apt update 2>&1) #Ejecuta el comando en segundo plano y guarda la salida como un texto en la variable "salida" el `2>&1` adjunta tanto la salida de errores como la normal, no es obligatorio pero es recomendado hacerlo para detectar fallos
+
+#El orden de comprovacion importa muchisimo, sin el entonces no daria el codigo de error correspondiente al verdadero error
+
+if [ "$EUID" -ne 0 ]; then #La variable $EUID siempre esta en bash y se usa para comprobar si el script se ejecuta como root, el "-ne" es el equivalente a el distinto que "!=" ya que bash no usa esa sintaxis.
+    echo "Fallo. Codigo de error: root:1"
+    echo "Ejecute el scritp como root"
+    exit 2
+elif echo "$salida" | grep -q "Fallo\|Err\|Failed to fetch"; then #Se usa "echo" para printear la salida en la terminal filtrandola con grep para buscar palabras de error
+    echo "Fallo. Codigo de error: wifi:1" #Se asigna un codigo de error, generalmente son numeros pero quiero hacer que se puedan entender en la propia terminal
+    echo "Compruebe su conexion a internet y vuelva a intentar"
+    exit 1
+else
+    echo "Cumplido"
+    exit 0
+fi
